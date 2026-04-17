@@ -1,6 +1,6 @@
 //Mongo DB Connectivity
 var {MongoClient} =require('mongodb')
-var mongoserver = new MongoClient('mongodb://hamza2451999_db_user:JOSBZS7RI0FbWmZF@ac-gktqdpz-shard-00-00.0pbxr4w.mongodb.net:27017,ac-gktqdpz-shard-00-01.0pbxr4w.mongodb.net:27017,ac-gktqdpz-shard-00-02.0pbxr4w.mongodb.net:27017/?ssl=true&replicaSet=atlas-b8xwau-shard-0&authSource=admin&appName=HamzaCluster')
+var mongoserver = new MongoClient(process.env.MONGO_URI)
 
 
 //Node Server Creation 
