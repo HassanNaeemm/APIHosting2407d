@@ -13,7 +13,7 @@ mongoserver.connect()
 //JSONWEBTOKEN
 var jwt = require('jsonwebtoken')
 
-var secretkey = 'secret123'
+var secretkey = process.env.JWT_SECRET
 //API - public 
 apiserver.get('/userssimple', async(req,res) =>{
     var users =  await mongoserver.db('testdb').collection('users').find().toArray()
